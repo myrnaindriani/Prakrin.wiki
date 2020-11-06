@@ -8,7 +8,10 @@
 
    ![](https://1.bp.blogspot.com/-PLEfGs6Tjl0/X6UUJFN2WGI/AAAAAAAAqgc/3ixCdWoHqZslp3hBYqyFLv7Q004vKOOmwCLcBGAsYHQ/s415/Screenshot_10.png)
 
-3. Tambahkan **#** seperti pada gambar dibawah.
+3. Tambahkan **#** dan repository seperti pada gambar dibawah, saya menggunakan repository kambing.
+
+
+   https://www.linuxsec.org/2019/01/repo-lokal-debian-stretch.html (link repository)
 
 
    ![](https://1.bp.blogspot.com/-s0-JPzlKaZ4/X6UV1ERaTgI/AAAAAAAAqgo/NPGcFQ-7hn86Hv7ISdQHpCdsecUCCXaYQCLcBGAsYHQ/s794/Screenshot_11.png)
