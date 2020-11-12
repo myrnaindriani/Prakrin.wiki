@@ -36,3 +36,11 @@
 
       ![](https://1.bp.blogspot.com/-TGRutpky6Mo/X6Oc4dPXgRI/AAAAAAAAqXM/Zn9oqo5l-oMMnSz1_7iw8rFN3mK5uqNmQCLcBGAsYHQ/s795/Screenshot_3.png)
 
+7. Untuk pembuatan file dalam folder, ikuti langkah berikut...
+    - Masuklah pada user yang ingin kalian buat file nya dengan menggunakan perintah cd namafolder/.
+    - Buatlah file dengan menggunakan perintah touch namafile.txt/.pdf/.cfg/.png dst sesuai yang kalian inginkan.
+    - Masuk kan perintah ls untuk melihat daftar file yang telah kalian buat sebelumnya.
+    - Lalu, ketikkan perintah ls -lah untuk melihat hasil apakah file yang dibuat telah berhasil pada folder tersebut atau tidak, jika seperti gambar dibawah, maka file telah berhasil dibuat.
+
+      ![](https://1.bp.blogspot.com/-Mat29WM_irg/X60mhS862UI/AAAAAAAAq1E/WM_TZQE-2L8lcNUQDfOapku5fPJ6L7g6wCLcBGAsYHQ/s568/Screenshot_7.png)
+
