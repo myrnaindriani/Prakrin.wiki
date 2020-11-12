@@ -26,18 +26,20 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
          Perintah : cd namafolder/ 
 
          Contoh : cd manajer_kerjasama_umum/
+                  
+         Terdapat: laporan_KU1, 2 dan 3.
 
-                        Teradapat: laporan_KU1, 2 dan 3.
+       - Masukan perintah:
 
-       - Masukan perintah: chmod 655 laporan_KU1.txt
+                           chmod 655 laporan_KU1.txt
 
-                                        chmod 655 laporan_KU2.txt
+                           chmod 655 laporan_KU2.txt
 
-                                        chmod 655 laporan_KU3.txt
+                           chmod 655 laporan_KU3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
-![](https://1.bp.blogspot.com/--pgJJnlJrY4/X6y9xhUTxRI/AAAAAAAAqxs/RqPqO6cHuU0McUN-C42c3n3HpIGJIloKQCLcBGAsYHQ/s632/Screenshot_2.png)
+ ![](https://1.bp.blogspot.com/--pgJJnlJrY4/X6y9xhUTxRI/AAAAAAAAqxs/RqPqO6cHuU0McUN-C42c3n3HpIGJIloKQCLcBGAsYHQ/s632/Screenshot_2.png)
 
 
    2.  Mengatur permission laporan_FI1.txt, laporan_FI2.txt dan laporan_FI3.txt menjadi -r-xr---wx-
@@ -47,13 +49,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_filter_industri/
 
-                        Terdapat: laporan_FI1, 2 dan 3.
+         Terdapat: laporan_FI1, 2 dan 3.
 
-       - Masukan perintah: chmod 543 laporan_FI1.txt
+       - Masukan perintah:
 
-                                        chmod 543 laporan_FI2.txt
+                           chmod 543 laporan_FI1.txt
 
-                                        chmod 543 laporan_FI3.txt
+                           chmod 543 laporan_FI2.txt
+
+                           chmod 543 laporan_FI3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -67,13 +71,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_Pelatihan/
 
-                        Terdapat: laporan_P1, 2 dan 3.
+         Terdapat: laporan_P1, 2 dan 3.
 
-       - Masukan perintah: chmod 654 laporan_P1.txt
+       - Masukan perintah: 
 
-                                        chmod 654 laporan_P2.txt
+                          chmod 654 laporan_P1.txt
 
-                                        chmod 654 laporan_P3.txt
+                          chmod 654 laporan_P2.txt
+
+                          chmod 654 laporan_P3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -87,13 +93,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_software/
 
-                        Terdapat: laporan_S1, 2 dan 3.
+         Terdapat: laporan_S1, 2 dan 3.
 
-       - Masukan perintah: chmod 600 laporan_S1.txt
+       - Masukan perintah:
 
-                                        chmod 600 laporan_S2.txt
+                          chmod 600 laporan_S1.txt
 
-                                        chmod 600 laporan_S3.txt
+                          chmod 600 laporan_S2.txt
+
+                          chmod 600 laporan_S3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -107,13 +115,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_personalia/
 
-                        Terdapat: laporan_PA1, 2 dan 3.
+         Terdapat: laporan_PA1, 2 dan 3.
 
-       - Masukan perintah: chmod 543 laporan_PA1.txt
+       - Masukan perintah:
 
-                                        chmod 543 laporan_PA2.txt
+                           chmod 543 laporan_PA1.txt
 
-                                        chmod 543 laporan_PA3.txt
+                           chmod 543 laporan_PA2.txt
+
+                           chmod 543 laporan_PA3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -128,13 +138,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_keuangan/
 
-                        Terdapat: laporan_K1, 2 dan 3.
+         Terdapat: laporan_K1, 2 dan 3.
 
-       - Masukan perintah: chmod 554 laporan_K1.txt
+       - Masukan perintah:
 
-                                        chmod 554 laporan_K2.txt
+                           chmod 554 laporan_K1.txt
 
-                                        chmod 554 laporan_K3.txt
+                           chmod 554 laporan_K2.txt
+
+                           chmod 554 laporan_K3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -148,13 +160,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_konstruksi/
 
-                        Terdapat: laporan_KI1, 2 dan 3.
+         Terdapat: laporan_KI1, 2 dan 3.
 
-       - Masukan perintah: chmod 777 laporan_KI1.txt
+       - Masukan perintah:
 
-                                        chmod 777 laporan_KI2.txt
+                           chmod 777 laporan_KI1.txt
 
-                                        chmod 777 laporan_KI3.txt
+                           chmod 777 laporan_KI2.txt
+
+                           chmod 777 laporan_KI3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -168,13 +182,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_pemasaran/
 
-                        Terdapat: laporan_PN1, 2 dan 3.
+         Terdapat: laporan_PN1, 2 dan 3.
 
-       - Masukan perintah: chmod 555 laporan_PN1.txt
+       - Masukan perintah:
 
-                                        chmod 555 laporan_PN2.txt
+                           chmod 555 laporan_PN1.txt
 
-                                        chmod 555 laporan_PN3.txt
+                           chmod 555 laporan_PN2.txt
+
+                           chmod 555 laporan_PN3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -188,13 +204,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd manajer_estimate_tender/
 
-                        Terdapat: laporan_ET1, 2 dan 3.
+         Terdapat: laporan_ET1, 2 dan 3.
 
-       - Masukan perintah: chmod 504 laporan_ET1.txt
+       - Masukan perintah:
 
-                                        chmod 504 laporan_ET2.txt
+                           chmod 504 laporan_ET1.txt
 
-                                        chmod 504 laporan_ET3.txt
+                           chmod 504 laporan_ET2.txt
+
+                           chmod 504 laporan_ET3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -208,13 +226,15 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
          Contoh : cd TKJ/
 
-                        Terdapat: laporan_TKJ1, 2 dan 3.
+         Terdapat: laporan_TKJ1, 2 dan 3.
 
-       - Masukan perintah: chmod 651 laporan_TKJ1.txt
+       - Masukan perintah:
 
-                                        chmod 651 laporan_TKJ2.txt
+                           chmod 651 laporan_TKJ1.txt
 
-                                        chmod 651 laporan_TKJ3.txt
+                           chmod 651 laporan_TKJ2.txt
+
+                           chmod 651 laporan_TKJ3.txt
 
         - Untuk mengecheck nya, gunakan perintah ls -lah
 
@@ -226,6 +246,7 @@ PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya ter
 
 
 2.) CHOWN adalah perintah di linux yang bisa mengubah kepemilikan suatu file atau folder ke user lain. Saat kita memiliki file (contoh: laporan_KU1.txt, laporan_KU2.txt dan laporan_KU3.txt) dan kita ingin membuat owner dan grup file ini menjadi sesuai yang kalian inginkan, lalu untuk memisahkan nya dengan menggunakan simbol titik dua ":".
+
 Contoh 1:
 
 - Masuk kedalam folder yang terdapat file yang telah kalian buat.
@@ -234,7 +255,7 @@ Contoh 1:
 
          Contoh : cd manajer_kerjasama_umum/
 
-                        Terdapat: laporan_TKJ1, 2 dan 3.
+         Terdapat: laporan_TKJ1, 2 dan 3.
 
 - Contoh perintah: chown -R ina:ina /home/myrna/manajer_kerjasama_umum.
 
@@ -270,7 +291,7 @@ Contoh 2:
 
          Contoh : cd manajer_software/
 
-                        Terdapat: laporan_S1, 2 dan 3.
+         Terdapat: laporan_S1, 2 dan 3.
 
 - Contoh perintah: chown -R mychelle:mychelle /home/myrna/manajer_software.
 
