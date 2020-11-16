@@ -8,8 +8,11 @@ Jadi didalam linux kita akan menemukan 3 jenis atau kelas yang berbeda, yaitu:
 
 - Others : Semua pengguna lainnya dalam sistem yang bukan owner atau member dari sebuah grup.
 
-PS: 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya terdapat di github sebelumnya).
-    2. Saya telah membuat 3 file disetiap folder nya.
+PS:
+ 1. Saya telah membuat 10 user, 10 folder dan 10 group (cara pembuatannya terdapat di github sebelumnya).
+
+ 2. Saya telah membuat 3 file disetiap folder nya.
+
 
 1.) CHMOD adalah perintah yang digunakan untuk merubah hak akses atau permission dari suatu file atau folder. Perintah chmod akan memungkinkan kita untuk mengganti permission dari file/folder. Kita akan belajar bagaimana cara melakukannya hanya dengan menyertakan nomor - nomor secara bersamaan. Setiap tipe permission memiliki nomor nya masing - masing.
 
