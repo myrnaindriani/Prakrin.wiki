@@ -104,3 +104,18 @@ Uer : 5
 
    ![](https://1.bp.blogspot.com/-B0bXH6GPcfU/X7Oj-mb-MUI/AAAAAAAArD8/tf2G5oWRWkYd3fefM39BgOzKq9O4iYFzgCLcBGAsYHQ/s715/Screenshot_14.png)
 
+
+
+
+
+2.) Tentukan subnet yang diperlukan untuk membangun network untuk 120 orang CIDR / untuk setiap divisi?
+
+    IP Address          : 192.168.28.1/25
+    Rumus               : 2^(32-25) : 2^7 : 128
+    Broadcast           : 192.168.28.126
+    Network             : 192.168.28.0
+    Host min            : 192.168.28.1
+    Host Max            : 192.168.28.126
+    Range Host IP Aktif : 192.168.28.1 - 192.168.28.126
+    Subnetmask          : 255.255.255.(256 - 128)
+                          255.255.255.128
