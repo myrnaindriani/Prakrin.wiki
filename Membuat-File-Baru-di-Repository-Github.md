@@ -44,11 +44,11 @@ Mari membuat file!!!
 
    ![](https://1.bp.blogspot.com/-XzZH2bjX6RY/X7eK1hzL1UI/AAAAAAAArKE/8WHSyjnT9rQCHT0eTTnBrLpt6eLrs-pVQCLcBGAsYHQ/s691/Screenshot_12.png)
    
-   Contoh : _git config --global user.username "myrnaindriani"_
+   Contoh : _git config --global user.name "myrnaindriani"_
 
    ![](https://1.bp.blogspot.com/-hUHDWV636z4/X7eLG9xebBI/AAAAAAAArKM/V7nJrpakaboQay5PI8kR_qjJvZ4fm3P6gCLcBGAsYHQ/s600/Screenshot_13.png)
 
-8. Agar user bisa menhungkan repository local ke remote server gunakan perintah **git remote add origin**.
+8. Agar user bisa menghubungkan repository local ke remote server gunakan perintah **git remote add origin**.
 
    Contoh :  _git remote add origin_ 
 
