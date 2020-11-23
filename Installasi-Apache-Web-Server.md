@@ -47,7 +47,7 @@ Penginstallan Apache :
 
    Perintah : **Systemctl status apache2**
 
-  ![](https://1.bp.blogspot.com/-TsE9ql36f-8/X7ts6yse0iI/AAAAAAAArTw/OSSHoDNCSdg15Q_IRsrFAL04HgwmQCDTwCLcBGAsYHQ/s800/Screenshot_30.png)
+   ![](https://1.bp.blogspot.com/-TsE9ql36f-8/X7ts6yse0iI/AAAAAAAArTw/OSSHoDNCSdg15Q_IRsrFAL04HgwmQCDTwCLcBGAsYHQ/s800/Screenshot_30.png)
 
 6. Untuk memverifikasi bahwa semuanya berfungsi dengan benar, buka browser lalu ketikkan alamat IP server kalian, dan kalian akan melihat halaman awal default apache seperti pada gambar dibawah.
 
