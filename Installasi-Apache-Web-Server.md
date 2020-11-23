@@ -43,11 +43,17 @@ Penginstallan Apache :
 
    ![](https://1.bp.blogspot.com/-LskaMrLFYz8/X7tNbnYpMvI/AAAAAAAArSY/miAM5t2xIrIZvO_GWefxDSarr5p2ntZsQCLcBGAsYHQ/s802/Screenshot_23.png)
 
-5. Untuk memverifikasi bahwa semuanya berfungsi dengan benar, buka browser lalu ketikkan alamat IP server kalian, dan kalian akan melihat halaman awal default apache seperti pada gambar dibawah.
+5. Cek status apakah telah siap untuk melakukan koneksi atau belum.
+
+   Perintah : **Systemctl status apache2**
+
+  ![](https://1.bp.blogspot.com/-TsE9ql36f-8/X7ts6yse0iI/AAAAAAAArTw/OSSHoDNCSdg15Q_IRsrFAL04HgwmQCDTwCLcBGAsYHQ/s800/Screenshot_30.png)
+
+6. Untuk memverifikasi bahwa semuanya berfungsi dengan benar, buka browser lalu ketikkan alamat IP server kalian, dan kalian akan melihat halaman awal default apache seperti pada gambar dibawah.
 
    ![](https://1.bp.blogspot.com/-I0L_gE-IOeA/X7tQv5SP_XI/AAAAAAAArSk/XuG52EIVG1UEE4TCazpDVw_AInG4sZd_ACLcBGAsYHQ/s1364/Screenshot_8.png)
 
-6. Masuklah kedalam folder apache.
+7. Masuklah kedalam folder apache.
 
    Perintah : **cd /etc/apache2**
 
@@ -57,7 +63,7 @@ Penginstallan Apache :
 
    ![](https://1.bp.blogspot.com/-2nENpvWczZM/X7tVj-lBoqI/AAAAAAAArSw/KGD96ZK1LXw6RrcabKBhYjygqyC1k-fZACLcBGAsYHQ/s483/Screenshot_24.png)
 
-7. Masuklah kedalam folder.
+8. Masuklah kedalam folder.
 
    Perintah : **cd sites-available**
 
@@ -67,19 +73,19 @@ Penginstallan Apache :
 
     ![](https://1.bp.blogspot.com/-8mdoKHDTw0g/X7tWCDcv-PI/AAAAAAAArS4/zfn6CTEk8ok5SyS1sxIGGSiaVXAHz_CUQCLcBGAsYHQ/s482/Screenshot_25.png)
 
-8. Untuk menampilkan konten file atau output dari suatu perintah dalam halaman 000-default.conf, masukkan perintah.
+9. Untuk menampilkan konten file atau output dari suatu perintah dalam halaman 000-default.conf, masukkan perintah.
 
    Perintah : **less 000-default.conf**
 
    ![](https://1.bp.blogspot.com/-2Te7TeXLfCk/X7tWjnoqnvI/AAAAAAAArTA/GgHl3mgWdCAm5JZ4Ny-v18GYMxevYR0mACLcBGAsYHQ/s781/Screenshot_26.png)
 
-9. Untuk menampilkan konten file atau output dari suatu perintah dalam halaman default-ssl.conf, masukkan perintah.
+10. Untuk menampilkan konten file atau output dari suatu perintah dalam halaman default-ssl.conf, masukkan perintah.
 
    Perintah : **less default-ssl.conf**
 
    ![](https://1.bp.blogspot.com/-iecUMRl3ty8/X7tYcCfFBDI/AAAAAAAArTM/czgQ1zCq0xItWJRYJP30JScbHkqXxBmWwCLcBGAsYHQ/s768/Screenshot_27.png)
 
-10. Keluarlah dari folder sites-available.
+11. Keluarlah dari folder sites-available.
 
     Perintah : **cd ..**
 
@@ -89,7 +95,7 @@ Penginstallan Apache :
 
     ![](https://1.bp.blogspot.com/-Vpd7Bx3WPnI/X7tZCTsUQrI/AAAAAAAArTU/1Kn-fB2TT-cdudEeadsCLHqSxCJ03utsQCLcBGAsYHQ/s502/Screenshot_28.png)
 
-11. Masuklah kedalam folder sites-enabled.
+12. Masuklah kedalam folder sites-enabled.
 
     Perintah : **cd sites-enabled**
 
@@ -99,7 +105,11 @@ Penginstallan Apache :
 
     ![](https://1.bp.blogspot.com/-YSw-flDFnU8/X7tb2qv0W5I/AAAAAAAArTg/hYlHLCs6xCMplDQejHZ3eSBA52qBSWPjwCLcBGAsYHQ/s778/Screenshot_29.png)
 
+13. Lihat lah isi file 000-default.conf.
 
+    Perintah : **cat 000-default.conf**
+
+    ![](https://1.bp.blogspot.com/-13M2c6tyUlo/X7ttqjXpHrI/AAAAAAAArT4/hbs8t-2DVKULAzgEwuDPTEupGsHiBdSrwCLcBGAsYHQ/s782/Screenshot_31.png)
 
   
                                                                       ~ SEMOGA BERMANFAAT~
