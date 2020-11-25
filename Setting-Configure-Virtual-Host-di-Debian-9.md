@@ -156,7 +156,7 @@ _**Web Server**_ adalah sebuah software yang berfungsi untuk menerima dan melaya
 
    ![](https://1.bp.blogspot.com/-QRjvwbmTUyA/X74cYjh-4wI/AAAAAAAArbw/smMXtjeTpQYpWPBIppcvVryThLRGgtWuQCLcBGAsYHQ/s798/Screenshot_82.png)
 
-3. Masuklah kedalam lynx kalian.
+3. Masuklah kedalam lynx kalian dengan menggunakan servername kalian yang lain, jika kalian membuat nya lebih dari satu.
 
    Perintah : **lynx servername**
 
