@@ -126,7 +126,7 @@ _**Web Server**_ adalah sebuah software yang berfungsi untuk menerima dan melaya
 
     ![](https://1.bp.blogspot.com/-E0q0Qy-PQzA/X74fjHVp_WI/AAAAAAAArcQ/Kg-7rJa2pmkkzT59EeWd2bacx0ZZenO8gCLcBGAsYHQ/s785/Screenshot_71.png)
 
-20. Lalu aktifkan virtual host dengan perintah..
+20. Lalu aktifkan virtual host dengan perintah a2ensite.
 
     Perintah : **a2ensite namafile**
 
