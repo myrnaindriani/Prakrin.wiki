@@ -110,7 +110,7 @@ _**Web Server**_ adalah sebuah software yang berfungsi untuk menerima dan melaya
 
     ![](https://1.bp.blogspot.com/-jOVhhPQl-zE/X74Y1_BkSXI/AAAAAAAArao/2NpkSRzadUIqTC428EXI_P-WwpPW7ORhgCLcBGAsYHQ/s654/Screenshot_45.png)
 
-17. Masuk kedalam file yang kalian buat.
+17. Masuk kedalam file pengcopy-an yang kalian tuju sebelumnya.
 
     Perintah : **nano nama file**
 
