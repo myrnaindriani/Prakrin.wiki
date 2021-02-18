@@ -19,7 +19,7 @@ Soal logika :
 
 ![](https://1.bp.blogspot.com/-3cFOh6fZE6U/YC4FlLRbhNI/AAAAAAAAt-c/34mYwGQLzrkOxVDxVHWYtbJAerC1gSihQCLcBGAsYHQ/s959/Screenshot_13.png)
 
-> Bentuk Penulisan Rumus : =IF(J4>80;"BAIK"IF(J4>78;"CUKUP";"KURANG")) Jika sudah, lakukan drag dari K4 hingga K14.
+> Bentuk Penulisan Rumus : =IF(J4>80;"BAIK";IF(J4>78;"CUKUP";"KURANG")) Jika sudah, lakukan drag dari K4 hingga K14.
 
 ![](https://1.bp.blogspot.com/-aUXULdQivN0/YC4EstShVvI/AAAAAAAAt-U/ATAm_pQqqAswbLnblZJftBQOBEcTYyq4wCLcBGAsYHQ/s1041/Screenshot_11.png)
 
