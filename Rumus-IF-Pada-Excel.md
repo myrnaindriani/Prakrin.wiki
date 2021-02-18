@@ -1,4 +1,4 @@
-### IF Ganda
+### IF Ganda / Multi
 
 Rumus IF merupakan salah satu dari fungsi logika yang berfungsi mencari nilai dengan syarat dan pilihan tertentu. Rumus IF ganda/multi adalah jenis rumus logika IF yang terdiri dari 2 atau lebih IF dalam penulisan rumus.
 
