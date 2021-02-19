@@ -13,16 +13,16 @@ Rumus IF merupakan salah satu dari fungsi logika yang berfungsi mencari nilai de
 **Contoh Penggunaan Rumus IF Ganda**
 
 Soal logika : 
-- Jika rata - rata nilai siswa **lebih dari 80**, maka keterangan predikat **Baik**.
-- Jika rata - rata nilai siswa **lebih dari 78**, maka keterangan predikat **cukup**.
-- Jika rata - rata nilai siswa **kurang dari 78**, maka keterangan predikat **kurang**.
+- Jika rata - rata nilai siswa **lebih dari 79**, maka keterangan predikat **Baik**.
+- Jika rata - rata nilai siswa **lebih dari 75**, maka keterangan predikat **cukup**.
+- Jika rata - rata nilai siswa **kurang dari 75**, maka keterangan predikat **kurang**.
 
-![](https://1.bp.blogspot.com/-3cFOh6fZE6U/YC4FlLRbhNI/AAAAAAAAt-c/34mYwGQLzrkOxVDxVHWYtbJAerC1gSihQCLcBGAsYHQ/s959/Screenshot_13.png)
+![](https://1.bp.blogspot.com/-lpBL8a1_V90/YC9J8pNvP7I/AAAAAAAAuAE/6KrRAzGO-5URRekJXP-mmQKBxDziyFDDwCLcBGAsYHQ/s1271/Screenshot_17.png)
 
-> Bentuk Penulisan Rumus : =IF(J4>80;"BAIK";IF(J4>78;"CUKUP";"KURANG")) Jika sudah, lakukan drag dari K4 hingga K14.
+> Bentuk Penulisan Rumus : =IF(J4>79;"BAIK";IF(J4>75;"CUKUP";"KURANG")) Jika sudah, lakukan drag dari L4 hingga L14.
 
-![](https://1.bp.blogspot.com/-aUXULdQivN0/YC4EstShVvI/AAAAAAAAt-U/ATAm_pQqqAswbLnblZJftBQOBEcTYyq4wCLcBGAsYHQ/s1041/Screenshot_11.png)
+![](https://1.bp.blogspot.com/-BL3KFiS4-Rk/YC9J8xnmdGI/AAAAAAAAuAM/ncoAfMlDxPIOxTmz7iMw0kA_TuK41jT9ACLcBGAsYHQ/s1272/Screenshot_18.png)
 
 **Hasilnya!!!**
 
-![](https://1.bp.blogspot.com/-k7hkaG43j8k/YC4FrhNvuxI/AAAAAAAAt-g/iXiNuS15DTQALXD3zLsKq0gYh37vr191ACLcBGAsYHQ/s980/Screenshot_12.png)
+![](https://1.bp.blogspot.com/-VStxjZt_T2Y/YC9J8-NmutI/AAAAAAAAuAI/TtJeeThFeE44Wiz0J2JjhnwWzcLqpzG8QCLcBGAsYHQ/s1245/Screenshot_19.png)
