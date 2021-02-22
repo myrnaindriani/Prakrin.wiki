@@ -14,12 +14,12 @@ Rumus IF merupakan salah satu dari fungsi logika yang berfungsi mencari nilai de
 
 Soal logika : 
 - Jika rata - rata nilai siswa **lebih dari 79**, maka keterangan predikat **Baik**.
-- Jika rata - rata nilai siswa **lebih dari 79**, maka keterangan predikat **cukup**.
-- Jika rata - rata nilai siswa **kurang dari 79**, maka keterangan predikat **kurang**.
+- Jika rata - rata nilai siswa **lebih dari 70**, maka keterangan predikat **cukup**.
+- Jika rata - rata nilai siswa **kurang dari 70**, maka keterangan predikat **kurang**.
 
 ![](https://1.bp.blogspot.com/-lpBL8a1_V90/YC9J8pNvP7I/AAAAAAAAuAE/6KrRAzGO-5URRekJXP-mmQKBxDziyFDDwCLcBGAsYHQ/s1271/Screenshot_17.png)
 
-> Bentuk Penulisan Rumus : =IF(J4>79;"BAIK";IF(J4>79;"CUKUP";"KURANG")) Jika sudah, lakukan drag dari L4 hingga L14.
+> Bentuk Penulisan Rumus : =IF(J4>79;"BAIK";IF(J4>=70;"CUKUP";"KURANG")) Jika sudah, lakukan drag dari L4 hingga L14.
 
 ![](https://1.bp.blogspot.com/-Sazvbxd0A_s/YDMh9kt9QcI/AAAAAAAAuFg/ADMM4FUp168F-vTRYUfbp7tcRJJDQesFgCLcBGAsYHQ/s1300/Screenshot_20.png)
 
