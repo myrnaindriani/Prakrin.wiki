@@ -4,7 +4,7 @@ Contoh Soal :
 
 1. Terdapat 4 laptop yang masing - masing laptop memiliki harga Rp 5.750.000, toko yang menjual laptop tersebut baru buka sehingga laptop tersebut memiliki potongan harga sebesar 20%, 35%, 65% dan 80%. Lalu, berapa harga yang harus dibayar untuk membeli laptop tersebut?
 
-![](https://1.bp.blogspot.com/-HJp-Dq8SwpE/YDNUrC0o2uI/AAAAAAAAuGY/VCoTSNcEw58k-n4Ubzk4eEE6lsLiJ4Q8QCLcBGAsYHQ/s364/Screenshot_1.png)
+![](https://1.bp.blogspot.com/-g1XCQwnftAI/YDNmfN4NEPI/AAAAAAAAuIQ/kLQ4HuYqyy4wbzA1LZo-QTMtMvZ7bpCWwCLcBGAsYHQ/s502/Screenshot_11.png)
 
 Jawab : 
 - Untuk menentukan besar diskon, dapat dihitung dengan menggunakan rumus **harga asli dikali diskon** atau **A2*B2**, jika sudah mendapatkan hasilnya lakukan drag dari C2 hingga C5.
