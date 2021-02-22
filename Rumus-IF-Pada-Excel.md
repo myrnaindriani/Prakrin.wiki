@@ -21,8 +21,8 @@ Soal logika :
 
 > Bentuk Penulisan Rumus : =IF(J4>79;"BAIK";IF(J4>75;"CUKUP";"KURANG")) Jika sudah, lakukan drag dari L4 hingga L14.
 
-![](https://1.bp.blogspot.com/-BL3KFiS4-Rk/YC9J8xnmdGI/AAAAAAAAuAM/ncoAfMlDxPIOxTmz7iMw0kA_TuK41jT9ACLcBGAsYHQ/s1272/Screenshot_18.png)
+![](https://1.bp.blogspot.com/-Sazvbxd0A_s/YDMh9kt9QcI/AAAAAAAAuFg/ADMM4FUp168F-vTRYUfbp7tcRJJDQesFgCLcBGAsYHQ/s1300/Screenshot_20.png)
 
 **Hasilnya!!!**
 
-![](https://1.bp.blogspot.com/-VStxjZt_T2Y/YC9J8-NmutI/AAAAAAAAuAI/TtJeeThFeE44Wiz0J2JjhnwWzcLqpzG8QCLcBGAsYHQ/s1245/Screenshot_19.png)
+![](https://1.bp.blogspot.com/-_cnD-cVSZbY/YDMijCq4T_I/AAAAAAAAuF4/iGc_eUEcjvs1h27JXQ4EMHGEZGj0DbF6gCLcBGAsYHQ/s1245/Screenshot_21.png)
