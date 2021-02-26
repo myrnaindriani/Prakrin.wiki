@@ -26,7 +26,7 @@ Rumus Excel Left merupakan fungsi teks yang digunakan untuk mengambil karater at
 
 _**Contoh Rumus Excel LEFT Menggunakan Teks dari Sel Lain**_
 
-![](https://1.bp.blogspot.com/-ti0JPgW3acA/YDi4nb5oXuI/AAAAAAAAuRk/EVsUWEThP10Tjt6M0QTl7YffsWBVNgdawCLcBGAsYHQ/s556/Screenshot_7.png)
+![](https://1.bp.blogspot.com/-yvfldWvLjVo/YDi4nC_M3lI/AAAAAAAAuRg/-dTcZbcf3Z898LgDzK_99qpr9uaxsK6vgCLcBGAsYHQ/s557/Screenshot_6.png)
 
 Hal yang perlu diperhatikan : 
 - Ketika menggunakan fungsi left untuk mengambil sejumlah karakter string pastikan **jumlah karakter** bernilai lebih besar dari nol (tidak brnilai negatif), karena jika bernilai negatif maka keluaran akan menghasilkan pesan kesalahan berupa #VALUE! (Perhatikan no2).
@@ -45,7 +45,7 @@ Rumus Excel MID adalah fungsi teks yang digunakan untuk mengambil karakter atau 
 
 _**Contoh Rumus Excel MID Menggunakan Teks dari Sel Lain**_
 
-![](https://1.bp.blogspot.com/-Mj-ud4ClU4Y/YDi4mZNtN6I/AAAAAAAAuRU/drMiTLIo7f4BX6EvWGL4JMkenT0cNjk2wCLcBGAsYHQ/s445/Screenshot_11.png)
+![](https://1.bp.blogspot.com/-aJ9vLqfACns/YDjIZB_1q-I/AAAAAAAAuSY/R4sAuHuI9UA0JqMfk0R4-fPbQP5uCTX1gCLcBGAsYHQ/s446/Screenshot_14.png)
 
 Hal yang perlu diperhatikan : 
 - Jika awal karakter lebih besar dari pada panjang teks, maka fungsi MID akan mengeluarkan teks kosong (perhatikan no6).
@@ -63,7 +63,7 @@ Rumus RIGHT adalah dungsi teks yang digunakan untuk mengambil karakter atau bebe
 
 _**Contoh Rumus Excel RIGHT Menggunkan Teks dari Sel Lain**_
 
-![](https://1.bp.blogspot.com/-aWd226Ezu5c/YDi4mauWflI/AAAAAAAAuRc/_q0g26KVLSc15erywWDy9bxENg5cJjXUgCLcBGAsYHQ/w400-h131/Screenshot_5.png)
+![](https://1.bp.blogspot.com/-WoYIvAe0PR8/YDi4hluKYWI/AAAAAAAAuRQ/wJAZAdJqt50bIX2KqUyRmKAq0k8XWmixgCLcBGAsYHQ/s558/Screenshot_4.png)
 
 Hal yang perlu diperhatikan : 
 - Jumlah karakter fungsi right harus lebih besar dari pada nol.
