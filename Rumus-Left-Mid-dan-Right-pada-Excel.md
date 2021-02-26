@@ -73,5 +73,4 @@ Hal yang perlu diperhatikan :
 
 ### Contoh Perhitungan/Pembacaan
 
-![](https://1.bp.blogspot.com/-vKC8eJQ5gOA/YDjGEWyNhyI/AAAAAAAAuSQ/8gDUnrfJ3roxVCNrehm5KaxO_pDXfNIfACLcBGAsYHQ/s990/Screenshot_13.png)
-
+![](https://1.bp.blogspot.com/-ZupM-oF6JVs/YDjJOGGopTI/AAAAAAAAuSg/MJ7agWzPdoIeimrOZUw5GL3PwlhrqhMmwCLcBGAsYHQ/s972/Screenshot_15.png)
