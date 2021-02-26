@@ -18,7 +18,7 @@
 ### Rumus LEFT
 Rumus Excel Left merupakan fungsi teks yang digunakan untuk mengambil karater atau beberapa karakter yang berada paling kiri dalam suatu sel yang memuat string (teks). Berikut sistematika penulisan nya : 
 
-                                                                   =LEFT(text;[num_chars])
+                                             =LEFT(text;[num_chars])
 
 * Syntax **LEFT** digunakan untuk mendeklarasikan fungsi teks untuk mengambil karakter paling kiri.
 * **text** adalah teks yang diketik langsung, referensi sel, maupun teks hasil sebuah rumus Excel yang ingin diambil sebagian karakternya yang dimulai dari yang paling kiri.
@@ -36,7 +36,7 @@ Hal yang perlu diperhatikan :
 ### Rumus MID
 Rumus Excel MID adalah fungsi teks yang digunakan untuk mengambil karakter atau beberapa karakter tengah dari suatu sel  yang memuat string (teks). Berikut sistematika penulisannya : 
 
-                                                          =MID(text;start_num;num_chars)
+                                               =MID(text;start_num;num_chars)
 
 * Syntax **MID** digunakan untuk mendeklarasikan fungsi teks untuk mengambil karakter tengah.
 * **teks** adalah teks yang diketik langsung, referensi sel, maupun teks hasil buatan rumus excel yang ingin diambil sebagian karakternya.
@@ -55,7 +55,7 @@ Hal yang perlu diperhatikan :
 ### Rumus RIGHT
 Rumus RIGHT adalah dungsi teks yang digunakan untuk mengambil karakter atau beberapa karakter yang berada di paling kanan dari suatu sel yang memuat string (teks). Berikut sistematika penulisannya : 
 
-                                                                 =RIGHT(text;[num_chars])
+                                                      =RIGHT(text;[num_chars])
 
 * Syntax **RIGHT** digunakan untuk mendeklarasikan fungsi teks untuk mengambil karakter paling kanan.
 * **text** adalah teks yang diketik langsung, referensi sel, maupun teks hasil sebuah rumus Excel yang ingin diambil sebagian karakternya yang dimulai dari yang paling kanan.
