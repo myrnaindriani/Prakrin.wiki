@@ -1,6 +1,6 @@
 Rumus CountIF adalah fungsi yang ada pada Microsoft Excel yang digunakan untuk menghitung berapa banyak data menggunakan kriteria/syarat/kondisi yang dapat ditentukan sendiri.
 
-                        =COUNTIF(RANGE;CRITERIA)
+                                       =COUNTIF(RANGE;CRITERIA)
 
 * RANGE merupakan sekelompok cell yang akan dihitung jumlah data nya.
 * CRITERIA merupakan kriteria/syarat/kondisi yang ditentukan, atau bisa juga disebut sebagai syarat data yang akan dihitung jumlah nya.
