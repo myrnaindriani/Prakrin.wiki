@@ -20,4 +20,4 @@
 
 - **=SUMIF(K2:K8;"<"&100)** Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai kurang dari 100 pada range K2:K8.
 
-  **Angka yang kurang dari 100 pada range K2:K8 adalah 50+50 = 100**
+  _**Angka yang kurang dari 100 pada range K2:K8 adalah 50+50 = 100**_
