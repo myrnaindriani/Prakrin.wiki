@@ -67,11 +67,11 @@ Untuk menghitung pajak, gunakan fungsi HLOOKUP di sel H5, kemudian copy formula 
 
 **Menghitung Gaji Bersih**
 
-Untuk menghitung gaji bersih, gunakan fungsi SUM di sel i5, kemudian copy formula atau drag hingga sel i9, perhatikan gambar dibawah.
+Untuk menghitung gaji bersih, gunakan rumus aritmatika di sel i5, kemudian copy formula atau drag hingga sel i9, perhatikan gambar dibawah.
 
-Rumus Penulisan untuk sel I5 : **=SUM(G5-H5)** atau dengan **=G5-H5** kemudian copy hingga sel I9
+Rumus Penulisan untuk sel I5 : **=G5-H5** kemudian copy hingga sel I9
 
-![](https://1.bp.blogspot.com/-v23hXcHG3FQ/YCoP013SNBI/AAAAAAAAt4c/sEDCJfB6Ba0y-_v0A_rc43RhasuxFJa9QCLcBGAsYHQ/s658/Screenshot_7.png)
+![](https://1.bp.blogspot.com/-159lGQ1slQc/YENKG1izJAI/AAAAAAAAujc/osQQ17OWMZ45pYBlRSpY_P14Kxpc6P5OwCLcBGAsYHQ/s922/Screenshot_15.png)
 
 **Menghitung Total**
 
