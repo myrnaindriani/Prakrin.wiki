@@ -71,7 +71,7 @@ Untuk menghitung gaji bersih, gunakan rumus aritmatika di sel i5, kemudian copy 
 
 Rumus Penulisan untuk sel I5 : **=G5-H5** kemudian copy hingga sel I9
 
-![](https://1.bp.blogspot.com/-159lGQ1slQc/YENKG1izJAI/AAAAAAAAujc/osQQ17OWMZ45pYBlRSpY_P14Kxpc6P5OwCLcBGAsYHQ/s922/Screenshot_15.png)
+![](https://1.bp.blogspot.com/-W8_igq10frU/YENLz7eubTI/AAAAAAAAujs/8ilvCJJiKvs9wsKrdHoDOaSuWYcxffaagCLcBGAsYHQ/s699/Screenshot_17.png)
 
 **Menghitung Total**
 
